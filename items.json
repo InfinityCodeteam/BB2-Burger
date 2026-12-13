@@ -5,8 +5,8 @@
     "name": "أوريجنال بيف",
     "desc": "خس - خيار مخلل - بصل فريش - قطعة لحم 150 جم - صوص تكساس - صوص شيدر أمريكي",
     "price": {
-      "single": 145,
-      "double": 195
+      "single": 165,
+      "double": 215
     },
     "image": "https://i.postimg.cc/PxDKx256/Whats-App-Image-2026-09-18-at-7-07-18-PM-removebg-preview.png",
     "featured": false
@@ -17,8 +17,8 @@
     "name": "سموكد روما",
     "desc": "خس - خيار مخلل - بصل فريش - قطعة لحم 150 جم محشية شيدر - صوص سويت تشيلي - صوص شيدر أمريكي - 4 قطع بيبروني - 2 موتزاريلا ستيكس",
     "price": {
-      "single": 200,
-      "double": 250
+      "single": 220,
+      "double": 270
     },
     "image": "https://i.postimg.cc/PxDKx254/Whats-App-Image-2026-09-18-at-7-07-20-PM-removebg-preview.png",
     "featured": false
@@ -29,8 +29,8 @@
     "name": "بيكون فولكانو",
     "desc": "خس - خيار مخلل - بصل فريش - قطعة لحم 150 جم محشية بيكون مشوي - 2 موتزاريلا ستيكس - ثاوزند آيلاند - صوص شيدر أمريكي",
     "price": {
-      "single": 195,
-      "double": 245
+      "single": 215,
+      "double": 265
     },
     "image": "https://i.postimg.cc/9frL3W39/Whats-App-Image-2026-09-18-at-7-07-28-PM-removebg-preview.png",
     "featured": false
@@ -41,8 +41,8 @@
     "name": "سموكد فاير",
     "desc": "خس - خيار مخلل - بصل فريش - قطعة لحم 150 جم - سبايسي مايونيز - 2 أصابع شيدر هالبينو - قطع هالبينو - صوص شيدر أمريكي",
     "price": {
-      "single": 185,
-      "double": 235
+      "single": 205,
+      "double": 265
     },
     "image": "https://i.postimg.cc/CxKNDFKR/Whats-App-Image-2026-09-18-at-7-07-03-PM-removebg-preview.png",
     "featured": false
@@ -53,8 +53,8 @@
     "name": "بي بي تو برجر",
     "desc": "خس - خيار مخلل - بصل فريش - قطعة لحم 150 جم محشية موتزاريلا - قطعة تركي - 2 موتزاريلا ستيكس - BB2 Sauce - صوص شيدر أمريكي",
     "price": {
-      "single": 205,
-      "double": 255
+      "single": 225,
+      "double": 275
     },
     "image": "https://i.postimg.cc/02nnb6PF/Whats-App-Image-2026-09-18-at-7-07-00-PM-removebg-preview.png",
     "featured": true
@@ -65,8 +65,8 @@
     "name": "تشيزي مونستر",
     "desc": "خس - خيار مخلل - بصل فريش - قطعة لحم 150 جم محشية إيمنتال سويسري وشيدر أمريكي وموتزاريلا - مشروم فريش - كريمي رانش",
     "price": {
-      "single": 185,
-      "double": 235
+      "single": 205,
+      "double": 255
     },
     "image": "https://i.postimg.cc/MK55vcqb/Whats-App-Image-2026-09-18-at-7-06-59-PM-removebg-preview.png",
     "featured": false
@@ -77,8 +77,8 @@
     "name": "فولت سماش",
     "desc": "خس - خيار مخلل - بصل جريل - قطعة لحم 100 جم - شرائح إيمنتال - تكساس - صوص شيدر أمريكي",
     "price": {
-      "single": 160,
-      "double": 200
+      "single": 180,
+      "double": 220
     },
     "image": "https://i.postimg.cc/wjBVJ6B7/Whats-App-Image-2026-09-18-at-7-05-46-PM-removebg-preview.png",
     "featured": false
@@ -86,11 +86,11 @@
   {
     "id": 8,
     "category": "b",
-    "name": "سويت شاركول",
+    "name": "سويت مشروم",
     "desc": "خس - خيار مخلل - بصل جريل - قطعة لحم 100 جم - سويت أونيون آند مشروم - كريمي BB2 - صوص شيدر أمريكي",
     "price": {
-      "single": 175,
-      "double": 215
+      "single": 195,
+      "double": 235
     },
     "image": "https://i.postimg.cc/MGMmPdRy/Whats-App-Image-2026-09-18-at-7-06-45-PM-removebg-preview.png",
     "featured": false
@@ -101,8 +101,8 @@
     "name": "سماش كينج",
     "desc": "خس - خيار مخلل - بصل جريل - قطعة لحم 100 جم - روز صوص - قطعة روز بيف - 2 موتزاريلا ستيكس - صوص شيدر أمريكي",
     "price": {
-      "single": 200,
-      "double": 240
+      "single": 220,
+      "double": 260
     },
     "image": "https://i.postimg.cc/vZSvtp18/Whats-App-Image-2026-09-18-at-7-06-53-PM-removebg-preview.png",
     "featured": false
@@ -113,8 +113,8 @@
     "name": "أوريجنال تشيكن",
     "desc": "خس - خيار مخلل - قطعة تشيكن 120 جم - تكساس - صوص شيدر أمريكي",
     "price": {
-      "single": 135,
-      "double": 175
+      "single": 155,
+      "double": 195
     },
     "image": "https://i.postimg.cc/wByQf0Jk/Whats-App-Image-2026-09-18-at-7-06-55-PM-removebg-preview.png",
     "featured": false
@@ -125,8 +125,8 @@
     "name": "تشيكن ناشفال",
     "desc": "خس - خيار مخلل - قطعة تشيكن 120 جم - ناشفال - سبايسي مايونيز - صوص شيدر أمريكي - 2 موتزاريلا ستيكس - شريحة تركي",
     "price": {
-      "single": 185,
-      "double": 225
+      "single": 205,
+      "double": 245
     },
     "image": "https://i.postimg.cc/R0NgrM5x/Whats-App-Image-2026-09-18-at-7-07-27-PM-removebg-preview-(1).png",
     "featured": true
@@ -137,8 +137,8 @@
     "name": "رانش بوم",
     "desc": "خس - خيار مخلل - قطعة تشيكن 120 جم - كريمي رانش - كريمي فيلادلفيا - صوص شيدر أمريكي - شريحة إيمنتال - مشروم مشوي",
     "price": {
-      "single": 170,
-      "double": 210
+      "single": 190,
+      "double": 230
     },
     "image": "https://i.postimg.cc/pd4qRgx6/Whats-App-Image-2026-09-18-at-7-07-27-PM-1-removebg-preview.png",
     "featured": false
@@ -149,8 +149,8 @@
     "name": "تشيلي تشيكن",
     "desc": "خس - خيار مخلل - قطعة تشيكن 120 جم - صوص شيدر أمريكي - صوص سويت تشيلي - قطعة بيكون مشوي",
     "price": {
-      "single": 180,
-      "double": 220
+      "single": 200,
+      "double": 240
     },
     "image": "https://i.postimg.cc/1XcH0X69/Whats-App-Image-2026-09-18-at-7-07-22-PM-removebg-preview.png",
     "featured": false
@@ -161,8 +161,8 @@
     "name": "روز تشيكن",
     "desc": "خس - خيار مخلل - قطعة تشيكن 120 جم - قطعة روز بيف - 2 موتزاريلا ستيكس - روز صوص - صوص شيدر أمريكي",
     "price": {
-      "single": 180,
-      "double": 220
+      "single": 200,
+      "double": 240
     },
     "image": "https://i.postimg.cc/0jqnJDz7/Whats-App-Image-2026-09-18-at-7-07-23-PM-removebg-preview-(1).png",
     "featured": false
@@ -173,8 +173,8 @@
     "name": "تشيكن باربكيو",
     "desc": "خس - خيار مخلل - قطعة تشيكن 120 جم - 4 قطع بيبروني - 2 موتزاريلا ستيكس - صوص باربيكيو - صوص شيدر",
     "price": {
-      "single": 185,
-      "double": 225
+      "single": 205,
+      "double": 245
     },
     "image": "https://i.postimg.cc/ncpTFKbk/Whats-App-Image-2026-09-18-at-7-06-57-PM-removebg-preview.png",
     "featured": false
@@ -185,7 +185,7 @@
     "name": "كلاسيك فرايز",
     "desc": "بطاطس مقلية",
     "price": {
-      "single": 60
+      "single": 75
     },
     "image": "https://via.placeholder.com/150",
     "featured": false
@@ -196,7 +196,7 @@
     "name": "تشيز فرايز",
     "desc": "بطاطس + صوص جبنة",
     "price": {
-      "single": 80
+      "single": 95
     },
     "image": "https://via.placeholder.com/150",
     "featured": false
@@ -207,7 +207,7 @@
     "name": "لودد فرايز",
     "desc": "بطاطس مع سماش برجر + بصل فريش مفروم + صوص جبنة + توابل",
     "price": {
-      "single": 120
+      "single": 135
     },
     "image": "https://via.placeholder.com/150",
     "featured": false
@@ -218,7 +218,7 @@
     "name": "ستربس حار",
     "desc": "قطعتان استربس حار",
     "price": {
-      "single": 80
+      "single": 95
     },
     "image": "https://via.placeholder.com/150",
     "featured": false
@@ -229,7 +229,7 @@
     "name": "هوت ستار فرايز",
     "desc": "بطاطس، هالبينو، قطع استربس، صوص جبنة، توابل",
     "price": {
-      "single": 100
+      "single": 115
     },
     "image": "https://via.placeholder.com/150",
     "featured": false
@@ -240,7 +240,7 @@
     "name": "كيدز ميل بيف",
     "desc": "بيف + بطاطس + عصير + لعبة",
     "price": {
-      "single": 110
+      "single": 135
     },
     "image": "https://via.placeholder.com/150",
     "featured": false
@@ -251,7 +251,7 @@
     "name": "كيدز ميل تشيكن",
     "desc": "تشيكن + بطاطس + عصير + لعبة",
     "price": {
-      "single": 100
+      "single": 120
     },
     "image": "https://via.placeholder.com/150",
     "featured": false
@@ -273,7 +273,7 @@
     "name": "كولا",
     "desc": "",
     "price": {
-      "single": 25
+      "single": 30
     },
     "image": "https://via.placeholder.com/150",
     "featured": false
