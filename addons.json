@@ -1,12 +1,12 @@
 [
-  { "id": "mozz-sticks", "name": "موتزريلا ستيكس", "price": 25 },
-  { "id": "mushroom", "name": "مشروم", "price": 20 },
-  { "id": "jalapeno", "name": "هاليبينو", "price": 20 },
-  { "id": "caramel-on", "name": "بصل مكرمل", "price": 20 },
+  { "id": "mozz-sticks", "name": "موتزريلا ستيكس", "price": 30},
+  { "id": "mushroom", "name": "مشروم", "price": 30 },
+  { "id": "jalapeno", "name": "هاليبينو", "price": 30},
+  { "id": "caramel-on", "name": "بصل مكرمل", "price": 30},
   { "id": "turkey", "name": "تركي", "price": 30 },
   { "id": "pepperoni", "name": "ببروني", "price": 30 },
   { "id": "bacon", "name": "بيكون", "price": 30 },
-  { "id": "cheese", "name": "جبنة", "price": 25 },
-  { "id": "tasty", "name": "تاستي", "price": 20 },
-  { "id": "texas", "name": "تكساس", "price": 20 }
+  { "id": "cheese", "name": "جبنة", "price": 30 },
+  { "id": "tasty", "name": "تاستي", "price": 30},
+  { "id": "texas", "name": "تكساس", "price": 30}
 ]
